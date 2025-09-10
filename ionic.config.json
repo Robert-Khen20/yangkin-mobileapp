@@ -1,0 +1,7 @@
+{
+  "name": "Yangkin",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

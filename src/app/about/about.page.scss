@@ -1,0 +1,128 @@
+/* Background */
+:root {
+  --background: #0a0f1f;
+  --card-bg: rgba(20, 30, 60, 0.8);
+  --primary-neon: #00f6ff;
+  --secondary-neon: #ff00f7;
+  --text-color: #e0e0ff;
+}
+#khen{
+  color: white;
+  font-size: larger;
+}
+ion-toolbar {
+  --background: #487a9e;
+  border-bottom: 1px solid var(--primary-neon);
+  box-shadow: 0 0 15px rgba(0, 246, 255, 0.4);
+}
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e9f0f0;
+  text-shadow: 0 0 10px #00f9ff, 0 0 20px #00e0ff;
+  
+}
+ion-title{
+  margin-top: 20px;
+}
+ion-buttons ion-button {
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s ease;
+  padding-top: 35px;
+  color: white;
+}
+
+.futuristic-bg {
+  --background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  background: var(--background);
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Logo / Title */
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e9f0f0;
+  text-shadow: 0 0 10px #00f9ff, 0 0 20px #00e0ff;
+}
+
+/* Navigation Buttons */
+ion-button {
+  color: #00f9ff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+ion-button:hover {
+  text-shadow: 0 0 8px #00f9ff, 0 0 16px #00d9ff;
+}
+
+/* Cards */
+.futuristic-card {
+  --background: rgba(20, 20, 30, 0.8);
+  border: 1px solid #00f9ff;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(0, 249, 255, 0.6);
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease-in-out;
+}
+.futuristic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(0, 249, 255, 0.9);
+}
+
+/* Section Titles */
+ion-card-title {
+  color: #00f9ff;
+  text-shadow: 0 0 8px #00f9ff, 0 0 16px #00d9ff;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Links */
+a {
+  color: #00f9ff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 6px #ff00ff, 0 0 12px #ff00ff;
+}
+
+/* List styling */
+#achievements ul {
+  list-style: none;
+  padding: 0;
+}
+#achievements li {
+  padding: 8px 0;
+  font-size: 1rem;
+  color: white;
+}
+ion-button.active-link {
+  position: relative;
+  color: #00ffe5; /* Futuristic neon color */
+  font-weight: bold;
+}
+
+ion-button.active-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 2px;
+  background: linear-gradient(90deg, #00ffe5, #ff00ff);
+  border-radius: 2px;
+  box-shadow: 0 0 8px #00ffe5;
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 5px #00ffe5; }
+  to { box-shadow: 0 0 20px #ff00ff; }
+}
+

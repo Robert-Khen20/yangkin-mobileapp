@@ -1,0 +1,152 @@
+:root {
+  --background: #0a0f1f;
+  --card-bg: rgba(20, 30, 60, 0.8);
+  --primary-neon: #00f6ff;
+  --secondary-neon: #ff00f7;
+  --text-color: #e0e0ff;
+}
+ion-toolbar {
+  --background: #487a9e;
+  border-bottom: 1px solid var(--primary-neon);
+  box-shadow: 0 0 15px rgba(0, 246, 255, 0.4);
+}
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e9f0f0;
+  text-shadow: 0 0 10px #00f9ff, 0 0 20px #00e0ff;
+  
+}
+ion-title{
+  margin-top: 20px;
+}
+ion-buttons ion-button {
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 20px;
+  padding-top: 35px;
+  transition: 0.3s ease;
+  color: white;
+}
+ion-card-content{
+    color: white;
+    font-size: larger;
+}
+/* Futuristic Background */
+.futuristic-home {
+  --background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  background: var(--background);
+  font-family: 'Orbitron', sans-serif;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glowing animated background orbs */
+.futuristic-home::before,
+.futuristic-home::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0,249,255,0.5) 0%, transparent 70%);
+  animation: float 10s infinite ease-in-out alternate;
+}
+.futuristic-home::before {
+  width: 400px;
+  height: 400px;
+  top: -100px;
+  left: -100px;
+}
+.futuristic-home::after {
+  width: 300px;
+  height: 300px;
+  bottom: -80px;
+  right: -80px;
+  background: radial-gradient(circle, rgba(255,0,255,0.5) 0%, transparent 70%);
+}
+
+/* Animation */
+@keyframes float {
+  from { transform: translateY(0px) scale(1); }
+  to { transform: translateY(30px) scale(1.1); }
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px 60px;
+  z-index: 1;
+  position: relative;
+}
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #00f9ff;
+  text-shadow: 0 0 15px #00f9ff, 0 0 30px #00d9ff;
+}
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+.hero-btn {
+  margin-top: 20px;
+  --background: #00f9ff;
+  --color: #000;
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 0 15px #00f9ff;
+  transition: 0.3s;
+}
+.hero-btn:hover {
+  --background: #ff00ff;
+  color: #fff;
+  box-shadow: 0 0 25px #ff00ff;
+}
+
+/* HIGHLIGHTS */
+.highlights {
+  margin-top: 50px;
+  z-index: 1;
+  position: relative;
+}
+.highlight-card {
+  --background: rgba(20, 20, 40, 0.8);
+  border: 1px solid #00f9ff;
+  box-shadow: 0 0 15px rgba(0,249,255,0.6);
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  transition: transform 0.3s;
+}
+.highlight-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(255, 0, 255, 0.9);
+}
+ion-card-title {
+  color: #00f9ff;
+  text-shadow: 0 0 6px #00f9ff, 0 0 14px #00d9ff;
+}
+ion-button.active-link {
+  position: relative;
+  color: #00ffe5; /* Futuristic neon color */
+  font-weight: bold;
+}
+
+ion-button.active-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 2px;
+  background: linear-gradient(90deg, #00ffe5, #ff00ff);
+  border-radius: 2px;
+  box-shadow: 0 0 8px #00ffe5;
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 5px #00ffe5; }
+  to { box-shadow: 0 0 20px #ff00ff; }
+}

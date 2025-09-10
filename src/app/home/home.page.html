@@ -1,0 +1,61 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      <span class="logo">⚡ RK</span>
+    </ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/home" routerLinkActive="active-link" fill="clear">Home</ion-button>
+      <ion-button routerLink="/about" routerLinkActive="active-link" fill="clear">About</ion-button>
+      <ion-button routerLink="/gallery" routerLinkActive="active-link" fill="clear">Gallery</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="futuristic-home">
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1 class="hero-title">Robert Khen Yangkin BSIT-3B</h1>
+    <h2 class="hero-subtitle">🚀 Futuristic Programmer & App Innovator</h2>
+    <ion-button class="hero-btn" href="/about" expand="block">Know more!</ion-button>
+  </section>
+
+  <!-- QUICK HIGHLIGHTS -->
+  <section class="highlights">
+    <ion-grid>
+      <ion-row>
+        <ion-col size="12" size-md="4">
+          <ion-card class="highlight-card">
+            <ion-card-header>
+              <ion-card-title>💡 Innovator</ion-card-title>
+            </ion-card-header>
+            <ion-card-content>
+              Building futuristic solutions with AI, web, and mobile.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+        <ion-col size="12" size-md="4">
+          <ion-card class="highlight-card">
+            <ion-card-header>
+              <ion-card-title>⚡ Speed & Performance</ion-card-title>
+            </ion-card-header>
+            <ion-card-content>
+              Creating apps optimized for speed, security, and UI.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+        <ion-col size="12" size-md="4">
+          <ion-card class="highlight-card">
+            <ion-card-header>
+              <ion-card-title>🌌 Vision</ion-card-title>
+            </ion-card-header>
+            <ion-card-content>
+              Crafting digital experiences that feel ahead of time.
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </section>
+
+</ion-content>
